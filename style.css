@@ -1,0 +1,69 @@
+.main-page{
+    height: 700px;
+    width: 100%;
+}
+.page1{
+    height:700px;
+    width: 2%;
+    float: left;
+    background-color: rgb(93, 238, 112);
+}
+.page2{
+    height: 700px;
+    width: 78%;
+    float: left;
+    background: linear-gradient(#22C1C3, #FDBB2D);
+}
+.page3{
+    height: 700px;
+    width: 20%;
+    float: left;
+}
+.header{
+    height: 100px;
+    width: 100%;
+    float: left;
+    background-color: rgb(93, 238, 112);
+}
+.intro{
+    height: 100px;
+    width: 100%;
+    margin-left: 100px;
+}
+.intro-name{
+    font-size: x-large;
+    font-family: fantasy;
+}
+.img1{
+    height: 100px;
+    width: 200px;
+    margin-top: 20px;
+    margin-left: 35px;
+}
+.img-div{
+    height: 250px;
+    width: 100%;
+    background-color: rgb(161, 152, 152);
+    
+}
+.img-saiz{
+    height: 200px;
+    width: 300px;
+}
+.im{
+    height: 250px;
+    width: 100%;
+}
+.ads{
+    height: 450px;
+    width: 100%;
+}
+.off{
+    padding-left: 80%;
+}
+.scroll{
+    border: 2px double #22C1C3;
+    padding-left: 10px;
+    box-sizing: border-box;
+}
+/* for the scrollbar color */
